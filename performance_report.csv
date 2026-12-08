@@ -1,0 +1,11 @@
+StudentID,Name,English,Physics,Chemistry,Mathematics,ComputerScience,Total,Percentage,Category
+S006,Sana,95,96,94,93,98,476,95.2,Excellent
+S004,Meera,92,87,90,94,96,459,91.8,Excellent
+S002,Diya,88,91,89,94,95,457,91.4,Excellent
+S008,Anaya,83,80,86,84,90,423,84.6,Very Good
+S001,Aarav,78,82,80,88,91,419,83.8,Very Good
+S010,Myra,84,81,85,80,82,412,82.4,Very Good
+S007,Reyansh,74,78,75,79,85,391,78.2,Very Good
+S003,Kabir,69,72,70,76,81,368,73.6,Good
+S009,Vihaan,67,70,60,73,82,352,70.4,Good
+S005,Ishaan,58,61,55,68,59,301,60.2,Good
