@@ -111,9 +111,11 @@ Meera    459        91.8 Excellent
 
 ### Generated Charts
 
-![Average Marks by Subject](assets/subject_averages.png)
+![Average Marks by Subject](https://raw.githubusercontent.com/ayushsen2009/student-performance-analysis-system/main/assets/subject_averages.png
+)
 
-![Student Count by Performance Band](assets/performance_bands.png)
+![Student Count by Performance Band](https://raw.githubusercontent.com/ayushsen2009/student-performance-analysis-system/main/assets/performance_bands.png
+)
 
 ---
 
